@@ -1,0 +1,74 @@
+{
+  "shortcuts": [
+    {
+      "name": "markdown_converter_web",
+      "description": "格式转换工具",
+      "type": "python",
+      "value": "/Users/yuniancong/Desktop/Codex/markdown_converter_web/start_app.py",
+      "group": "General",
+      "pythonEnv": "/Users/yuniancong/myenv",
+      "globalShortcut": ""
+    },
+    {
+      "name": "本地端口管理器",
+      "description": "端口管理",
+      "type": "terminal",
+      "value": "cd /Users/yuniancong/Desktop/Codex/port-manager && npm run start-app",
+      "group": "General",
+      "pythonEnv": "",
+      "globalShortcut": ""
+    },
+    {
+      "name": "图文报告生成器",
+      "description": "",
+      "type": "python",
+      "value": "/Users/yuniancong/Desktop/自制工具/图文报告生成器-2025-0904-1345/repair_report_tool-11.py",
+      "group": "General",
+      "pythonEnv": "/Users/yuniancong/myenv/bin/python",
+      "globalShortcut": ""
+    },
+    {
+      "name": "pdf水印删除工具-定位",
+      "description": "",
+      "type": "python",
+      "value": "/Users/yuniancong/Desktop/自制工具/pdf水印删除工具-2025-0904-1345/pdf_coordinate_finder.py",
+      "group": "General",
+      "pythonEnv": "/Users/yuniancong/myenv/bin/python",
+      "globalShortcut": ""
+    },
+    {
+      "name": "pdf水印删除-执行",
+      "description": "",
+      "type": "python",
+      "value": "/Users/yuniancong/Desktop/自制工具/pdf水印删除工具-2025-0904-1345/pdf_batch_cleaner.py",
+      "group": "General",
+      "pythonEnv": "/Users/yuniancong/myenv/bin/python",
+      "globalShortcut": ""
+    },
+    {
+      "name": "对照工具",
+      "description": "",
+      "type": "file",
+      "value": "/Users/yuniancong/Desktop/自制工具/对照工具-最新版-2025-0225-2356/index.html",
+      "group": "General",
+      "pythonEnv": "",
+      "globalShortcut": ""
+    },
+    {
+      "name": "本地pdf转换扫描件工具",
+      "description": "",
+      "type": "terminal",
+      "value": "cd /Users/yuniancong/Documents/Open-source-tools/lookscanned.io-main && npm run dev && npm run build",
+      "group": "General",
+      "pythonEnv": "",
+      "globalShortcut": ""
+    }
+  ],
+  "groups": [
+    "General",
+    "Development",
+    "Files",
+    "Web"
+  ],
+  "mainWindowShortcut": "CommandOrControl+0"
+}
